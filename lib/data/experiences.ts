@@ -2,7 +2,14 @@ import type { Experience } from "../types";
 
 export const experiences: Experience[] = [
   {
-    title: "Junior Software Developer",
+    title: "Data Engineer",
+    subtitle: "Canada Life",
+    period: "Nov. 2026 — Present",
+    description:
+      "Supporting Databricks projects for Canada Life on behalf of Electric Mind.",
+  },
+  {
+    title: "Software Developer",
     subtitle: "Entries",
     period: "Jul. 2026 — Aug. 2026",
     description:
